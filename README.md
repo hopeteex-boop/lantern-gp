@@ -1,5 +1,9 @@
 # Lantern GP — Night-Market Kart
 
+[![make.fun · best-kart-racer-game-20261222-1600](https://make.fun/badge/best-kart-racer-game-20261222-1600.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600?utm_source=github&utm_medium=readme&utm_campaign=best-kart-racer-game-20261222-1600)
+[![rank](https://make.fun/badge/best-kart-racer-game-20261222-1600/hopeteex-boop/lantern-gp/rank.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600/leaderboard)
+[![reward](https://make.fun/badge/best-kart-racer-game-20261222-1600/hopeteex-boop/lantern-gp/reward.svg)](https://make.fun/bounty/best-kart-racer-game-20261222-1600)
+
 5 laps · 8 karts · 12 lantern gates. A top-down kart racer around a
 lantern-lit night market, built for make.fun's best kart racer game bounty.
 
@@ -35,3 +39,5 @@ Or open `game/index.html` in a desktop browser. No build step, no network.
   and writes the dossier with `vendor/makefun-game.ts`
 
 MIT licensed. Original idea, art, names and sounds; no commercial game copied.
+
+<sub>Entered on [make.fun](https://make.fun/bounty/best-kart-racer-game-20261222-1600?ref=atsjrtvt) with ref=atsjrtvt.</sub>
